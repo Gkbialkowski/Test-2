@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GKB Neuropsychology | George K. Bialkowski, Psy.D.</title>
+  <meta name="description" content="Private practice neuropsychology for adults and older adults in Chicagoland. Comprehensive evaluations, clear feedback, and collaborative care." />
+  <meta name="author" content="George K. Bialkowski, Psy.D." />
+
+  <!-- Open Graph for sharing -->
+  <meta property="og:title" content="GKB Neuropsychology" />
+  <meta property="og:description" content="Neuropsychological evaluations for adults and older adults in the Chicago suburbs." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/headshot.jpg" />
+  <meta property="og:url" content="https://GKBNeuropsychology.com" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #121a36;
+      --ink: #e9edf7;
+      --muted: #b8c3d9;
+      --accent: #7aa2ff;
+      --accent-2: #9be2d9;
+      --shadow: 0 8px 28px rgba(5, 10, 30, 0.35);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--ink);
+      background: radial-gradient(1200px 800px at 80% -10%, #1b2552 0%, #0b1020 60%), var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap { width: min(1100px, 94%); margin: 0 auto; }
+
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: saturate(180%) blur(8px);
+      background: linear-gradient(to bottom, rgba(11,16,32,0.7), rgba(11,16,32,0.3));
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+    .brand { display: flex; gap: 12px; align-items: center; font-weight: 700; letter-spacing: 0.2px; }
+    .brand .dot { width: 10px; height: 10px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow: 0 0 0 3px rgba(122,162,255,0.15); }
+    .nav a { font-weight: 500; opacity: 0.95; }
+    .menu { display: flex; gap: 18px; align-items: center; }
+    .cta { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #0b1020; border-radius: 12px; font-weight: 700; box-shadow: var(--shadow); }
+    .cta:hover { text-decoration: none; transform: translateY(-1px); }
+
+    /* Hero */
+    .hero { padding: 72px 0 36px; }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 36px; align-items: center; }
+    .hero h1 { font-size: clamp(28px, 4.5vw, 44px); line-height: 1.15; margin: 8px 0 12px; }
+    .hero p { color: var(--muted); font-size: clamp(15px, 1.6vw, 18px); margin: 0 0 18px; }
+    .tag { display: inline-block; padding: 6px 10px; border-radius: 999px; font-size: 12px; background: rgba(122,162,255,0.17); color: #dfe7ff; border: 1px solid rgba(122,162,255,0.35); letter-spacing: 0.3px; }
+
+    .card { background: linear-gradient(180deg, rgba(20,28,60,0.7), rgba(14,20,46,0.85)); border: 1px solid rgba(255,255,255,0.06); border-radius: var(--radius); box-shadow: var(--shadow); }
+    .photo { aspect-ratio: 4/5; width: 100%; border-radius: var(--radius); object-fit: cover; border: 1px solid rgba(255,255,255,0.08); }
+
+    .quick { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
+    .pill { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08); padding: 10px 12px; border-radius: 10px; color: var(--muted); font-size: 14px; }
+
+    /* Sections */
+    section { padding: 54px 0; }
+    h2 { font-size: clamp(22px, 3.2vw, 30px); margin: 0 0 16px; }
+    .lead { color: var(--muted); max-width: 80ch; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .tile { padding: 18px; border-radius: 14px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); }
+    .tile h3 { margin: 6px 0 8px; font-size: 18px; }
+    .tile p { margin: 0; color: var(--muted); font-size: 15px; }
+
+    /* Contact */
+    .contact-card { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: 20px; }
+    .contact-item { padding: 14px; border-radius: 12px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    footer { padding: 40px 0 70px; color: var(--muted); font-size: 14px; text-align: center; }
+
+    /* Small screens */
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .contact-card { grid-template-columns: 1fr; }
+      .quick { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand"><span class="dot"></span> GKB Neuropsychology</div>
+      <nav class="menu">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#process">Evaluation Process</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="tel:+16303793457" aria-label="Call George">Call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="tag">Neuropsychological evaluations for adults and older adults</span>
+          <h1>George K. Bialkowski, Psy.D.</h1>
+          <p>Clinical neuropsychologist serving the Chicago suburbs. Clear answers to complex cognitive and emotional concerns.
+          </p>
+          <div class="quick">
+            <div class="pill">Attention and executive function</div>
+            <div class="pill">Memory and neurodegenerative concerns</div>
+            <div class="pill">Capacity and presurgical evaluations</div>
+          </div>
+        </div>
+        <div class="card">
+          <img class="photo" src="/headshot.jpg" alt="Portrait of Dr. George K. Bialkowski" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="wrap">
+        <h2>About</h2>
+        <p class="lead">Board‑eligible neuropsychologist with extensive experience in outpatient assessment and medical consultation for adults and older adults. Focus on differential diagnosis of mood disorders, attentional inefficiency, and neurodegenerative conditions. Collaborative approach with psychiatrists, neurologists, and primary care to guide care planning and patient education.</p>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="wrap">
+        <h2>Services</h2>
+        <div class="grid-3">
+          <div class="tile">
+            <h3>Comprehensive Evaluations</h3>
+            <p>Assessment of attention, memory, processing speed, language, visuospatial skills, and executive functions. Integration of mood and personality data when helpful.</p>
+          </div>
+          <div class="tile">
+            <h3>Diagnostic Clarification</h3>
+            <p>Clarify contributions of anxiety or depression, attentional disorders, and early neurodegenerative change to daily functioning.</p>
+          </div>
+          <div class="tile">
+            <h3>Capacity and Presurgical</h3>
+            <p>Medical decision‑making capacity, pain and neuromodulation candidacy, and practical recommendations to support care teams and families.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process">
+      <div class="wrap">
+        <h2>Evaluation Process</h2>
+        <div class="grid-2">
+          <div class="tile">
+            <h3>1. Consultation</h3>
+            <p>Brief phone or video consult to refine questions and logistics.</p>
+          </div>
+          <div class="tile">
+            <h3>2. Testing Session</h3>
+            <p>Standardized measures administered by a trained clinician. Pace adjusted for comfort.</p>
+          </div>
+          <div class="tile">
+            <h3>3. Interpretation</h3>
+            <p>Careful integration of cognitive, emotional, and medical information with clear documentation.</p>
+          </div>
+          <div class="tile">
+            <h3>4. Feedback</h3>
+            <p>Plain‑language review of results with time for questions. Actionable next steps for patients and providers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <div class="card contact-card">
+          <div class="contact-item">
+            <strong>Phone</strong><br>
+            <a href="tel:+16303793457">(630) 379‑3457</a>
+          </div>
+          <div class="contact-item">
+            <strong>Email</strong><br>
+            <a href="mailto:George.Bialkowski@gmail.com">George.Bialkowski@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <strong>Location</strong><br>
+            Aurora and Chicagoland
+          </div>
+          <div class="contact-item">
+            <strong>Availability</strong><br>
+            By appointment
+          </div>
+        </div>
+        <p class="lead" style="margin-top:14px">Outpatient and facility‑based services available. Collaboration with referring physicians and therapists welcomed.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>© <span id="year"></span> GKB Neuropsychology. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
